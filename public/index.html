@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mood Diary</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+  </head>
+  <body>
+    <div class="container">
+  
+      <h1>Mood Diary</h1>
+  
+      <div class="login">
+        <span id="username-display" style="display:none; margin-right:10px;">
+          Welcome, <span id="username-text"></span>!
+        </span>
+        <button id="login-btn">Login</button>
+        <button id="logout-btn">Logout</button>
+      </div>
+  
+      <!-- Log Mood + Date Range Search -->
+      <section class="feature-card">
+
+        <h2>Log Your Mood</h2>
+        <div class="mood">
+          <div class="mood-form">
+            <label for="color-select">Select a color:</label>
+            <select id="color-select">
+              <option value="#ff6961">Red</option>
+              <option value="#fdfd96">Yellow</option>
+              <option value="#77dd77">Green</option>
+              <option value="#84b6f4">Blue</option>
+              <option value="#cba0e3">Purple</option>
+            </select>
+
+            <label for="date-input">Select a date:</label>
+            <input type="date" id="date-input">
+      
+            <input type="text" id="phrase" placeholder="Enter a short phrase...">
+            <button id="post-btn">Post</button>
+          </div>
+
+          <div class="color-preview-wrapper">
+            <div id="color-preview"></div>
+          </div>
+        </div>
+
+        
+        <h2 style="margin-top:2rem;">View Mood Log Posts by Date</h2>
+
+        <label>Start Date:</label>
+        <input type="date" id="start-date-input">
+        <label>End Date:</label>
+        <input type="date" id="end-date-input">
+        <button id="filter-btn">Search Range</button>
+
+        <div id="posts-container">
+        <p>Search results will appear here after filtering:</p>
+      </section>
+  
+      <!-- Friends -->
+      <section class="feature-card">
+        <h2>Friends</h2>
+  
+        <input type="text" id="friend-username" placeholder="Friend's username">
+        <button onclick="sendFriendRequest()">Send Request</button>
+        <button onclick="loadFriendRequests()">Show Requests</button>
+        <button onclick="loadFriends()">Show Friends</button>
+  
+        <div id="friends-display"></div>
+  
+        <a href="/friendCalendars.html" class="calendar-link">View Friends' Calendars</a>
+      </section>
+  
+      <!-- Calendar -->
+      <div class="calendar-head">
+        <button id="prev-month">←</button>
+        <h2 id="month-year"></h2>
+        <button id="next-month">→</button>
+      </div>
+        <div class="calendarAndPost">
+        <div>
+          <table>
+            <thead>
+              <tr>
+                <th>Sun</th><th>Mon</th><th>Tue</th>
+                <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+              </tr>
+            </thead>
+            <tbody id="calendar-body"></tbody>
+          </table>
+        </div>
+        <div id="selected-phrase"></div>
+      </div>
+      </div>
+    <script src="javascripts/friends.js"></script>
+    <script src="javascripts/calendar.js"></script>
+    <script src="javascripts/authButtons.js"></script>
+    <script src="javascripts/logMood.js"></script>
+  </body>
+</html>
+
+
+

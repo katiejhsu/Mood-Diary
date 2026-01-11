@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Friends' Calendars</title>
+        <link rel="stylesheet" href="/stylesheets/style.css">
+    </head>
+    <body>
+        <h1>Friends' Calendars</h1>
+        <a href="/index.html">Back to My Calendar</a>
+        
+        <label for="friends-select">Select a friend:</label>
+        <select id="friends-select">
+            <option value="">Select a friend</option>
+        </select>
+
+        <div id="friend-calendar-container">
+            <div class="calendar-head">
+                <button id="friend-prev-month">Previous</button>
+                <h2 id="friend-month-year"></h2>
+                <button id="friend-next-month">Next</button>
+            </div>
+
+            <div class="calendarAndPost">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+                        </tr>
+                    </thead>
+                    <tbody id="friend-calendar-body">
+                    </tbody>
+                </table>
+                <div id="friend-selected-phrase"></div>
+            </div>
+        </div>
+
+        <script src="javascripts/friendCalendars.js"></script>
+    </body>
+</html>

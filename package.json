@@ -1,0 +1,23 @@
+{
+  "name": "express-starter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/www.cjs"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.0.0",
+    "debug": "~2.6.9",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "express-sessions": "^1.0.6",
+    "mongoose": "^8.20.0",
+    "morgan": "^1.10.1",
+    "msal-node-wrapper": "github:kylethayer/ms-identity-javascript-nodejs-tutorial-msal-node-v2-wrapper"
+  },
+  "description": "By: Brandon Kim, Julie Ganbold, Katie Hsu, Teresa Wang ## Who is our target audience? Our application is designed to focus on young adults and adolescents who want a simple and social way of tracking their emotions and connecting with friends on a genuine, mental-health-positive level. We want to create an application where users can log their daily moods with colors and short phrases. Users can look back at their inputs from previous days, turning their emotional experiences into a visual calendar. Whether it’s expressing disdain for an upcoming exam or celebrating a happy moment, we want to make emotional reflection quick but also expressive.",
+  "main": "app.js",
+  "author": "",
+  "license": "ISC"
+}

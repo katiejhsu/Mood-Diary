@@ -1,0 +1,267 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #d9e4ff, #ecd9ff);
+  padding: 2rem;
+  min-height: 100vh;
+  color: #333;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* MAIN LAYOUT WRAPPER */
+.container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* FEATURE CARD */
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 2px solid #d7d8ff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.mood {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem; /* spacing between the form and the color preview */
+}
+
+.mood-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;     /* spacing between fields */
+  width: 50%;
+  padding-left: 30px;
+}
+
+.color-preview-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70%;
+  height: 260px; 
+  margin: 0;
+}
+
+
+#color-preview {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  background: #ff6961; /* default matches "Red" */
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  
+}
+
+/* PAGE TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: -0.5rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #4a4a4a;
+}
+
+/* SECTION HEADINGS */
+h2 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* LOGIN SECTION */
+.login {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 auto 1rem auto;
+}
+
+#username-display {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* BUTTONS */
+button {
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+  max-width: 260px;
+}
+
+button:hover {
+  background: #5568d3;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102,126,234,0.35);
+}
+
+/* INPUTS */
+input, select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  font-size: 1rem;
+  width: 100%;
+  max-width: 260px;
+  margin-bottom: 1rem;
+}
+
+input:focus, select:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+/* FRIEND LIST BOX */
+#friends-display {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #faf9ff;
+  border-radius: 10px;
+  min-height: 40px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+}
+
+/* DATE RANGE POSTS */
+#posts-container {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #fafcff;
+  border-radius: 10px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.04);
+}
+
+/* SPECIAL LINK */
+.calendar-link {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  background: #ffffffaa;
+  border: 2px solid #c7c9ff;
+  color: #4a4ac7;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 12px;
+  margin-top: 1rem;
+  transition: 0.25s;
+}
+
+.calendar-link:hover {
+  background: #e7e8ff;
+  border-color: #8e92ff;
+}
+
+/* CALENDAR HEADER */
+.calendar-head {
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 16px 16px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+  border: 2px solid #d7d8ff;
+  border-bottom: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* CALENDAR SECTION CONTAINER */
+.calendarAndPost {
+  background: white;
+  padding: 2rem;
+  border-radius: 0 0 16px 16px;
+  border: 2px solid #d7d8ff;
+  border-top: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* CALENDAR TABLE */
+table {
+  width: 100%;
+  border-spacing: 6px;
+}
+
+thead th {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: #667eea;
+  letter-spacing: 0.8px;
+}
+
+td {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: #f4f4f8;
+}
+
+td:hover {
+  transform: scale(1.05);
+  background: #e9e9ff;
+}
+
+td.today {
+  border: 2px solid #667eea;
+  font-weight: bold;
+}
+
+td.selected {
+  outline: 3px solid rgba(102,126,234,0.4);
+}
+
+/* Mood colors */
+td.red { background: #ff6961; }
+td.yellow { background: #fdfd96; }
+td.green { background: #77dd77; }
+td.blue { background: #84b6f4; }
+td.purple { background: #cba0e3; }
+
+/* PHRASE VIEW BOX */
+#selected-phrase {
+  flex: 1;
+  background: #fafaff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  min-height: 120px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+  font-size: 1.05rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .calendar-head {
+    flex-direction: column;
+  }
+  td {
+    width: 40px;
+    height: 40px;
+  }
+}
