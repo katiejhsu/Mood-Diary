@@ -3,7 +3,8 @@ import mongoose from 'mongoose'
 const models = {}
 console.log("connecting to mongodb")
 
-await mongoose.connect("mongodb+srv://twang85_db_user:Wtt20030805@cluster0.zsxnd7u.mongodb.net/moodboard")
+// redacted mongoDB URI
+await mongoose.connect("")
 console.log("successfully connected to mongodb!")
 
 const userSchema = new mongoose.Schema({

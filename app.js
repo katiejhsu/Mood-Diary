@@ -11,7 +11,7 @@ const authConfig = {
     auth: {
         clientId: "dfdf32a9-a256-4f4d-ae46-ee6b307e34c5",
         authority: "https://login.microsoftonline.com/f6b6dd5b-f02f-441a-99a0-162ac5060bd2",
-        clientSecret: "4O-8Q~eJOjR0j8UlaXwY6JvE~6TqnJamyTN~yb~a",
+        // client secret redacted for privacy
         redirectUri: "/redirect"
         // https://final-project-group5-its0.onrender.com/redirect
     },
