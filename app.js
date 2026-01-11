@@ -50,7 +50,8 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 const oneDay = 1000 * 60 * 60 * 24
 app.use(sessions({
-    secret: "shhh",
+    // secret redacted
+    // secret: "",
     saveUninitialized: true,
     cookie: {maxAge: oneDay},
     resave: false
