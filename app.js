@@ -9,9 +9,10 @@ import WebAppAuthProvider from 'msal-node-wrapper';
 
 const authConfig = {
     auth: {
-        clientId: "dfdf32a9-a256-4f4d-ae46-ee6b307e34c5",
-        authority: "https://login.microsoftonline.com/f6b6dd5b-f02f-441a-99a0-162ac5060bd2",
-        // client secret redacted for privacy
+        // redacted for privacy
+        clientId: "",
+        authority: "",
+        
         redirectUri: "/redirect"
         // https://final-project-group5-its0.onrender.com/redirect
     },
